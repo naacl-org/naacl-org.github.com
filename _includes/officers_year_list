@@ -1,11 +1,8 @@
-
 <div class="more">
-<ul class="navigate">
-    {% for year in (2000..2025) %}
-    <li><a href="{{ root }}officers-{{ year }}.html">{{ year }}</a></li>
-    {% endfor %}
-    <li><a href="{{ root }}index.html">All</a></li>
-</ul>
+    <ul class="navigate">
+        {% for year in (2000..2027) %}
+        <li><a href="{{ root }}officers-{{ year }}.html">{{ year }}</a></li>
+        {% endfor %}
+        <li><a href="{{ root }}index.html">All</a></li>
+    </ul>
 </div>
-
-
